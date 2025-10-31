@@ -4,7 +4,7 @@ Part 1: Install dbt
 1. Create a dbt folder on your local machine
 1. Download and open VS Code 
 1. In VS Code, open a terminal and navigate to your dbt folder
-1. Create a python virtual environment: `virtualenv -p python3.11 dbt-env` or `python3 -m venv dbt-env`
+1. Create a python virtual environment: `virtualenv -p python3.11 dbt-env` 
 1. Activate your virtual environment: `source dbt-env/bin/activate`
 1. Install dbt core and the bigquery driver: `pip install dbt-bigquery`
 1. Check your install: `dbt --version`
