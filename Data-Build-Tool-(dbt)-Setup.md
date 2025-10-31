@@ -149,20 +149,19 @@ The output should show two tables instead of a table and view.
 
 The output should look like this:
 ```
-(dbt-env) scohen@dbt01:~/jaffle_shop$ dbt docs serve --port 8181
-00:31:11  Running with dbt=1.9.3
+dbt docs serve --port 8181
+15:54:24  Running with dbt=1.11.0-b3
 Serving docs at 8181
 To access from your browser, navigate to: http://localhost:8181
-
 
 
 Press Ctrl+C to exit.
 ```
 
-1. From VS Code, open the Ports tab from the bottom panel and find the "Open in Browser" option in the Forwarded Address section
-1. After a few seconds, the dbt documentation shows up:
-![dbt jaffle shop docs](https://github.com/cs329e-spring2025/snippets/blob/main/project6/dbt_jaffle_shop_docs.png)
-1. Click on the small icon that looks like a graph on the bottom right corner to open the lineage graph:
-![dbt jaffle shop lineage](https://github.com/cs329e-spring2025/snippets/blob/main/project6/dbt_jaffle_shop_lineage_graph.png)
+1. Open your browser and go to http://localhost:8181
+1. After a few seconds, the dbt documentation should show up:
+![dbt jaffle shop docs](https://github.com/cs378-fall2025/snippets/blob/main/screenshots/dbt_jaffle_shop_docs.png)
+1. Click on the small icon on the green icon on the bottom right-hand corner of the page:
+![dbt jaffle shop lineage](https://github.com/cs378-fall2025/snippets/blob/main/screenshots/dbt_jaffle_shop_lineage_graph.png)
 
-If you see the above, you are completely done with your setup. 
+If you see the above, you are done with the setup. 
