@@ -1,6 +1,6 @@
 Follow this guide to set up your dbt environment for this class. 
 
-Part 1: Install dbt
+### Part 1: Install dbt
 1. Create a dbt folder on your local machine
 1. Download and open VS Code 
 1. In VS Code, open a terminal and navigate to your dbt folder
@@ -22,7 +22,7 @@ Plugins:
 (dbt-env) $
 ```
 
-Part 2: Create a service account 
+### Part 2: Create a service account 
 1. From the GCP console, go to IAM & Admin
 1. From the left-hand menu, select Service Accounts
 1. Click on create service account and fill out the form
