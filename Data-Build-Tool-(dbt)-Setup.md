@@ -21,6 +21,7 @@ Plugins:
 
 (dbt-env) $
 ```
+Note: if you get an error, you probably don't have the right version of python installed. As of this writing, the driver works with python versions 3.11 - 3.13.   
 
 ### Part 2: Create a service account 
 1. From the GCP console, go to IAM & Admin
